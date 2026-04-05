@@ -1,0 +1,237 @@
+/* ===== CYBER THEME - PHISHTRACK ===== */
+
+body {
+    background-color: #0a0e1a !important;
+    color: #e2e8f0 !important;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ===== NAVIGATION ===== */
+nav {
+    background-color: #111827 !important;
+    border-bottom: 1px solid #00ff8833 !important;
+    box-shadow: 0 0 20px #00ff8811 !important;
+}
+
+/* ===== TOUS LES TEXTES ===== */
+h1, h2, h3, h4, h5, h6 {
+    color: #e2e8f0 !important;
+}
+
+p, span, div, li {
+    color: inherit;
+}
+
+.text-gray-800,
+.text-gray-900 { color: #f1f5f9 !important; }
+
+.text-gray-700 { color: #e2e8f0 !important; }
+
+.text-gray-600 { color: #cbd5e1 !important; }
+
+.text-gray-500 { color: #94a3b8 !important; }
+
+.text-gray-400 { color: #64748b !important; }
+
+/* ===== CARDS ===== */
+.bg-white {
+    background-color: #111827 !important;
+    border: 1px solid #1f2937 !important;
+}
+
+.bg-gray-50 {
+    background-color: #0f172a !important;
+}
+
+/* ===== HEADER DE PAGE ===== */
+header.bg-white {
+    background-color: #111827 !important;
+    border-bottom: 1px solid #00ff8822 !important;
+}
+
+header h2,
+.cyber-title {
+    color: #00ff88 !important;
+    text-shadow: 0 0 10px #00ff8844;
+}
+
+/* ===== TABLEAU ===== */
+table { color: #e2e8f0 !important; }
+
+thead { background-color: #0a0e1a !important; }
+
+th {
+    color: #00ff88 !important;
+    font-size: 0.75rem !important;
+    letter-spacing: 0.05em !important;
+    padding: 12px 16px !important;
+    border-bottom: 1px solid #00ff8833 !important;
+}
+
+td {
+    color: #e2e8f0 !important;
+    border-color: #1f2937 !important;
+    padding: 12px 16px !important;
+}
+
+tbody tr:hover {
+    background-color: #1f2937 !important;
+    transition: background 0.2s;
+}
+
+/* ===== FORMULAIRES ===== */
+label {
+    color: #94a3b8 !important;
+    font-size: 0.875rem !important;
+    font-weight: 500 !important;
+}
+
+input, select, textarea {
+    background-color: #1f2937 !important;
+    border: 1px solid #374151 !important;
+    color: #f1f5f9 !important;
+    border-radius: 8px !important;
+    padding: 8px 12px !important;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #00ff88 !important;
+    box-shadow: 0 0 0 2px #00ff8822 !important;
+    outline: none !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #4b5563 !important;
+}
+
+/* Options dans les selects */
+option {
+    background-color: #1f2937 !important;
+    color: #e2e8f0 !important;
+}
+
+/* ===== BOUTONS ===== */
+.bg-blue-600,
+button[type="submit"] {
+    background-color: #00ff88 !important;
+    color: #0a0e1a !important;
+    font-weight: 700 !important;
+    border-radius: 8px !important;
+    transition: all 0.2s !important;
+}
+
+.bg-blue-600:hover,
+button[type="submit"]:hover {
+    background-color: #00cc6a !important;
+    box-shadow: 0 0 15px #00ff8844 !important;
+}
+
+.bg-yellow-500 { background-color: #f59e0b !important; }
+.bg-red-500    { background-color: #ef4444 !important; }
+
+.bg-gray-300 {
+    background-color: #374151 !important;
+    color: #e2e8f0 !important;
+}
+
+/* ===== LIENS ===== */
+a {
+    transition: color 0.2s;
+}
+
+.text-blue-600,
+.hover\:underline {
+    color: #00ff88 !important;
+}
+
+/* ===== MESSAGES ERREUR ===== */
+.text-red-500 {
+    color: #f87171 !important;
+}
+
+/* ===== MESSAGE SUCCÈS ===== */
+.bg-green-100 {
+    background-color: #052e16 !important;
+    border-color: #00ff8833 !important;
+}
+
+.text-green-700 {
+    color: #00ff88 !important;
+}
+
+/* ===== STAT CARDS ===== */
+.stat-card {
+    background: linear-gradient(135deg, #111827, #1f2937) !important;
+    border: 1px solid #00ff8833 !important;
+    border-radius: 12px !important;
+    transition: transform 0.2s, box-shadow 0.2s !important;
+    animation: pulse-green 3s infinite;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px) !important;
+    box-shadow: 0 0 25px #00ff8822 !important;
+}
+
+/* ===== SCROLLBAR ===== */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #0a0e1a; }
+::-webkit-scrollbar-thumb {
+    background: #00ff8855;
+    border-radius: 3px;
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes pulse-green {
+    0%, 100% { box-shadow: 0 0 5px #00ff8833; }
+    50%       { box-shadow: 0 0 20px #00ff8866; }
+}
+
+/* ===== DIVIDERS ===== */
+.divide-gray-200 > * + * {
+    border-color: #1f2937 !important;
+}
+
+/* ===== SHADOW ===== */
+.shadow, .shadow-sm {
+    box-shadow: 0 4px 20px rgba(0,0,0,0.4) !important;
+}
+
+/* ===== ROUNDED ===== */
+.rounded-lg, .rounded-xl {
+    border-radius: 12px !important;
+}
+
+/* ===== COMPTEUR RÉSULTATS ===== */
+.text-sm {
+    color: #94a3b8;
+}
+/* ===== FIX FOND DE PAGE ===== */
+html {
+    background-color: #0a0e1a !important;
+}
+
+main, .min-h-screen {
+    background-color: #0a0e1a !important;
+}
+
+/* FIX zone contenu */
+.bg-gray-100 {
+    background-color: #0a0e1a !important;
+}
+
+/* ===== FIX COMPTEUR ===== */
+.text-sm {
+    color: #94a3b8 !important;
+}
+
+/* ===== FIX TEXTE TABLEAU ===== */
+tbody td:first-child {
+    color: #ffffff !important;
+    font-weight: 600 !important;
+}
+
+tbody td {
+    color: #cbd5e1 !important;
+}
