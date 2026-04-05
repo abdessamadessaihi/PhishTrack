@@ -125,25 +125,25 @@
                                 <span class="px-2 py-1 rounded-full text-xs" style="background:#052e16;color:#00ff88;">Résolu</span>
                             @endif
                         </td>
-
-                        <td class="px-6 py-4 text-sm" style="color:#6b7280;">
-                            {{ $incident->created_at->format('d/m/Y') }}
-                        </td>
-
                         <td class="px-6 py-4">
                             <div class="flex gap-2">
+                                <a href="{{ route('incidents.show', $incident) }}"
+                                class="px-3 py-1 rounded text-sm"
+                                style="background:#052e16; color:#00ff88;">
+                                    👁️ Voir
+                                </a>
                                 <a href="{{ route('incidents.edit', $incident) }}"
-                                   class="px-3 py-1 rounded text-sm"
-                                   style="background:#3d2600;color:#f59e0b;">
+                                class="px-3 py-1 rounded text-sm"
+                                style="background:#3d2600; color:#f59e0b;">
                                     ✏️ Modifier
                                 </a>
                                 <form action="{{ route('incidents.destroy', $incident) }}"
-                                      method="POST"
-                                      onsubmit="return confirm('Supprimer cet incident ?')">
+                                    method="POST"
+                                    onsubmit="return confirm('Supprimer cet incident ?')">
                                     @csrf
                                     @method('DELETE')
                                     <button class="px-3 py-1 rounded text-sm"
-                                            style="background:#3d0000;color:#ef4444;">
+                                            style="background:#3d0000; color:#ef4444;">
                                         🗑️ Supprimer
                                     </button>
                                 </form>

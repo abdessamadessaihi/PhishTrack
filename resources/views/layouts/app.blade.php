@@ -15,8 +15,8 @@
         @vite(['resources/css/app.css', 'resources/js/app.js'])
         <script src="https://cdn.tailwindcss.com"></script>
         <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-
-{{-- Thème dynamique --}}
+        <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+<link rel="stylesheet" id="theme-css" href="/css/{{ session('theme', 'cyber') }}.css">
         <link rel="stylesheet" id="theme-css" href="/css/{{ session('theme', 'cyber') }}.css">
     </head>
     <body class="font-sans antialiased">

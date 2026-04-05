@@ -83,6 +83,68 @@
                     @endforelse
                 </tbody>
             </table>
+            {{-- Pagination --}}
+@if($incidents->hasPages())
+<div class="px-6 py-4 flex items-center justify-between"
+     style="border-top:1px solid #1f2937;">
+
+    {{-- Info --}}
+    <div class="text-sm" style="color:#6b7280;">
+        Affichage de {{ $incidents->firstItem() }} à {{ $incidents->lastItem() }}
+        sur {{ $incidents->total() }} incidents
+    </div>
+
+    {{-- Boutons --}}
+    <div class="flex items-center gap-1">
+
+        {{-- Précédent --}}
+        @if($incidents->onFirstPage())
+            <span class="px-3 py-2 rounded-lg text-sm"
+                  style="background:#1f2937; color:#4b5563; cursor:not-allowed;">
+                ← Préc
+            </span>
+        @else
+            <a href="{{ $incidents->previousPageUrl() }}&{{ http_build_query(request()->except('page')) }}"
+               class="px-3 py-2 rounded-lg text-sm"
+               style="background:#1f2937; color:#e2e8f0;">
+                ← Préc
+            </a>
+        @endif
+
+        {{-- Pages numérotées --}}
+        @foreach($incidents->getUrlRange(1, $incidents->lastPage()) as $page => $url)
+            @if($page == $incidents->currentPage())
+                <span class="px-3 py-2 rounded-lg text-sm font-bold"
+                      style="background:#00ff8822; color:#00ff88;
+                             border:1px solid #00ff8844;">
+                    {{ $page }}
+                </span>
+            @else
+                <a href="{{ $url }}&{{ http_build_query(request()->except('page')) }}"
+                   class="px-3 py-2 rounded-lg text-sm"
+                   style="background:#1f2937; color:#9ca3af;">
+                    {{ $page }}
+                </a>
+            @endif
+        @endforeach
+
+        {{-- Suivant --}}
+        @if($incidents->hasMorePages())
+            <a href="{{ $incidents->nextPageUrl() }}&{{ http_build_query(request()->except('page')) }}"
+               class="px-3 py-2 rounded-lg text-sm"
+               style="background:#1f2937; color:#e2e8f0;">
+                Suiv →
+            </a>
+        @else
+            <span class="px-3 py-2 rounded-lg text-sm"
+                  style="background:#1f2937; color:#4b5563; cursor:not-allowed;">
+                Suiv →
+            </span>
+        @endif
+
+    </div>
+</div>
+@endif
         </div>
     </div>
 </x-app-layout>
